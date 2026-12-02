@@ -79,7 +79,7 @@ const sections: Section[] = [
         tel: "06 09 82 53 43"
       },
       {
-        name: "BOXE",
+        name: "BOXE ANGLAISE",
         price: "420 €",
         schedule: [
           "Lundi : 17h30 – 18h30",
@@ -359,6 +359,62 @@ export default function Pricing() {
               ))}
           </motion.div>
         </AnimatePresence>
+
+        {/* Open Mat Boxe Anglaise */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mt-14 md:mt-16 bg-mfc-gray rounded-2xl border border-white/10 hover:border-mfc-red/50 transition-all duration-300 shadow-2xl relative overflow-hidden p-8 md:p-10 group"
+        >
+          <div className="absolute -top-24 -right-24 w-64 h-64 bg-mfc-red/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+            <div className="max-w-xl">
+              <h3 className="text-3xl md:text-4xl font-oswald font-bold uppercase tracking-wide text-white">
+                Open Mat – <span className="text-mfc-red">Boxe anglaise</span>
+              </h3>
+              <div className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-black/40 border border-white/10 text-sm text-white">
+                <span aria-hidden="true">🥊</span>
+                <span className="font-medium text-gray-100">Samedi à 13h00</span>
+              </div>
+              <p className="mt-4 text-gray-300 font-light text-base leading-relaxed">
+                Session libre ouverte aux adhérents et pratiquants extérieurs pour perfectionner sa technique et partager des rounds dans l&apos;esprit du Marseille Fight Club.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full lg:w-auto lg:min-w-[440px] shrink-0">
+              <div className="bg-black/40 border border-white/10 rounded-xl p-5 flex flex-col justify-between text-center sm:text-left">
+                <div>
+                  <span className="text-[11px] font-oswald uppercase tracking-[0.18em] text-gray-400">
+                    Adhérents du Marseille Fight Club
+                  </span>
+                </div>
+                <div className="mt-4 flex items-baseline justify-center sm:justify-start">
+                  <span className="text-3xl font-oswald font-bold uppercase text-emerald-400 tracking-wide">
+                    Gratuit
+                  </span>
+                </div>
+              </div>
+
+              <div className="bg-black/40 border border-mfc-red/30 rounded-xl p-5 flex flex-col justify-between text-center sm:text-left">
+                <div>
+                  <span className="text-[11px] font-oswald uppercase tracking-[0.18em] text-gray-400">
+                    Personnes extérieures
+                  </span>
+                </div>
+                <div className="mt-4 flex items-baseline justify-center sm:justify-start">
+                  <span className="text-3xl font-oswald font-bold text-white">
+                    5 €
+                  </span>
+                  <span className="text-gray-400 text-xs ml-2 uppercase tracking-widest">
+                    / séance
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
