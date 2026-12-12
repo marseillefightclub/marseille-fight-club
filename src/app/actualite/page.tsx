@@ -16,6 +16,14 @@ export default function PressPage() {
       image: "/images/press/djirounFinalWinner.jpg"
     },
     {
+      id: "lorenzo-navarro-cwse-43-victoire-bradley-bunn",
+      title: "CWSE 43 : Lorenzo Navarro bat Bradley Bunn au premier round et confirme à Colchester",
+      excerpt: "Le 28 novembre 2026 à Colchester, Lorenzo Navarro s'impose par KO/TKO au 1er round (2 min 07 s) face à Bradley Bunn et décroche la ceinture amateur des poids mouches du CWSE.",
+      category: "CWSE 43",
+      date: "28 Novembre 2026",
+      image: "/images/press/lorenzo_2.jpg"
+    },
+    {
       id: "kenza-elkihel-vice-championne-du-monde-immaf-2026",
       title: "Kenza Elkihel Vice-Championne du Monde : L'Argent Mondial à Tbilissi pour le Marseille Fight Club",
       excerpt: "À Tbilissi, Kenza Elkihel décroche la médaille d'argent aux Championnats du Monde IMMAF 2026 (-52,2 kg) au terme d'une finale d'exception contre Assita Ouattara.",
