@@ -246,20 +246,6 @@ export default function LorenzoNavarroCwse43Page() {
           </p>
 
           <h2 className="text-3xl font-oswald font-bold text-white uppercase mt-16 mb-8 tracking-wider">
-            La remise du titre et les images d&apos;après-combat
-          </h2>
-          <p>
-            À l&apos;issue de la rencontre au Charter Hall, Lorenzo Navarro a posé dans la cage avec la ceinture dorée du Cage Warriors Academy sur l&apos;épaule, entouré de son encadrement, dont l&apos;entraîneur principal du Marseille Fight Club,{" "}
-            <Link href="/coachs" className="text-mfc-red hover:underline">
-              Jean-Michel Foissard
-            </Link>
-            .
-          </p>
-          <p>
-            Cette image prise dans l&apos;enceinte britannique témoigne de la satisfaction mesurée du clan marseillais après un déplacement parfaitement négocié. Aucune vidéo publique de la remise protocolaire ni déclaration officielle complète d&apos;après-combat n&apos;ayant été diffusée en ligne à la suite du gala, les réactions détaillées du combattant et de son coin à chaud ne sont pas retranscrites ici.
-          </p>
-
-          <h2 className="text-3xl font-oswald font-bold text-white uppercase mt-16 mb-8 tracking-wider">
             Le parcours de Lorenzo Navarro et son lien avec Marseille
           </h2>
           <p>
