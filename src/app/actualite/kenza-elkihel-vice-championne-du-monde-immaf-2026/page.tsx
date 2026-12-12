@@ -144,7 +144,7 @@ export default function KenzaElkihelArticlePage() {
         <article className="prose prose-invert prose-lg max-w-none font-inter text-gray-300 leading-relaxed">
           
           <p className="lead text-xl text-white font-medium mb-12 border-l-4 border-mfc-red pl-6">
-            Le 7 novembre 2026 restera gravé dans les annales du MMA phocéen. À Tbilissi, en Géorgie, lors de la journée de clôture des Championnats du Monde IMMAF 2026, Kenza Elkihel a franchi le palier ultime du circuit amateur en décrochant la médaille d&apos;argent mondiale dans la division Senior des −52,2 kg (Strawweight). Au terme d&apos;une finale d&apos;une intensité exceptionnelle face à la Française Assita Ouattara, la représentante du <Link href="/club" className="text-mfc-red hover:underline">Marseille Fight Club</Link> s&apos;est inclinée aux points par décision unanime, concrétisant une semaine magistrale qui la propulse parmi l&apos;élite mondiale des arts martiaux mixtes.
+            Le 7 novembre 2026 restera gravé dans les annales du MMA phocéen. À Tbilissi, en Géorgie, lors de la journée de clôture des Championnats du Monde IMMAF 2026, Kenza Elkihel a franchi le palier ultime du circuit amateur en décrochant la médaille d&apos;argent mondiale dans la division des −52,2 kg (Strawweight). Au terme d&apos;une finale d&apos;une intensité exceptionnelle face à la Française Assita Ouattara, la représentante du <Link href="/club" className="text-mfc-red hover:underline">Marseille Fight Club</Link> s&apos;est inclinée aux points par décision unanime, concrétisant une semaine magistrale qui la propulse parmi l&apos;élite mondiale des arts martiaux mixtes.
           </p>
 
           {/* Fiche Athlète Card */}
@@ -169,7 +169,7 @@ export default function KenzaElkihelArticlePage() {
               </div>
               <div>
                 <p className="text-gray-400 uppercase text-xs tracking-widest font-oswald mb-1">Division d&apos;âge</p>
-                <p className="text-white font-bold text-base">Seniors (Adultes)</p>
+                <p className="text-white font-bold text-base">Adultes</p>
               </div>
               <div>
                 <p className="text-gray-400 uppercase text-xs tracking-widest font-oswald mb-1">Représentation Nationale</p>
@@ -195,7 +195,7 @@ export default function KenzaElkihelArticlePage() {
             Pour mesurer la portée exacte de cette performance, il convient de rappeler ce que représentent les Championnats du Monde de l&apos;International Mixed Martial Arts Federation (IMMAF). Loin des rassemblements régionaux ou des circuits promotionnels isolés, l&apos;IMMAF est l&apos;unique instance globale à proposer un championnat du monde sous forme de tournoi olympique à élimination directe, homologué par les comités sportifs officiels.
           </p>
           <p>
-            Pendant sept jours consécutifs, du 1er au 7 novembre 2026, la capitale géorgienne a réuni des centaines d&apos;athlètes triés sur le volet, délégués par plus de 60 nations. Pas de passe-droit, pas de tirage complaisant : pour survivre dans le tableau des Seniors Strawweight, les prétendantes doivent enchaîner les pesées quotidiennes, maintenir un régime drastique à 52,2 kg, et affronter l&apos;élite du striking et de la lutte dans des combats sans round d&apos;observation.
+            Pendant sept jours consécutifs, du 1er au 7 novembre 2026, la capitale géorgienne a réuni des centaines d&apos;athlètes triés sur le volet, délégués par plus de 60 nations. Pas de passe-droit, pas de tirage complaisant : pour survivre dans le tableau des Strawweight, les prétendantes doivent enchaîner les pesées quotidiennes, maintenir un régime drastique à 52,2 kg, et affronter l&apos;élite du striking et de la lutte dans des combats sans round d&apos;observation.
           </p>
           <p>
             C&apos;est dans cette arène impitoyable que Kenza Elkihel s&apos;est illustrée au plus haut niveau mondial. Déjà aguerrie sur le circuit fédéral français et passée par les exigences de la salle marseillaise, elle est entrée dans le tournoi avec une concentration millimétrée, gravissant marche après marche jusqu&apos;à la confrontation suprême du samedi 7 novembre.
@@ -220,7 +220,7 @@ export default function KenzaElkihelArticlePage() {
           </div>
 
           <p>
-            À l&apos;issue du combat, les trois juges ont désigné Assita Ouattara vainqueur à l&apos;unanimité. Une issue nette et indiscutable qui consacre une très grande championne du monde tricolore, mais qui ne retire absolument rien à la grandeur de la prestation de Kenza. Être finaliste mondiale IMMAF dans la catégorie Senior, c&apos;est faire partie des deux meilleures combattantes amateurs de la planète à ce poids.
+            À l&apos;issue du combat, les trois juges ont désigné Assita Ouattara vainqueur à l&apos;unanimité. Une issue nette et indiscutable qui consacre une très grande championne du monde tricolore, mais qui ne retire absolument rien à la grandeur de la prestation de Kenza. Être finaliste mondiale IMMAF, c&apos;est faire partie des deux meilleures combattantes amateurs de la planète à ce poids.
           </p>
 
           <h2 className="text-3xl font-oswald font-bold text-white uppercase mt-16 mb-8 tracking-wider">
@@ -262,7 +262,7 @@ export default function KenzaElkihelArticlePage() {
                     <Award size={16} className="text-mfc-red mr-2 shrink-0" /> Championnats du Monde IMMAF 2026
                   </td>
                   <td className="px-5 py-4">Tbilissi (Géorgie) — Nov. 2026</td>
-                  <td className="px-5 py-4">Seniors −52,2 kg</td>
+                  <td className="px-5 py-4">Féminine −52,2 kg</td>
                   <td className="px-5 py-4 font-bold text-mfc-red">🥈 Médaille d&apos;Argent (Finaliste)</td>
                   <td className="px-5 py-4 text-xs uppercase tracking-wider text-gray-400">Team Maroc / MFC</td>
                 </tr>

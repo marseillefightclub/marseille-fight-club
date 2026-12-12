@@ -8,6 +8,14 @@ import { useRef } from "react";
 export default function PressPage() {
   const articles = [
     {
+      id: "ylies-djiroun-champion-pfl-mena-2026",
+      title: "PFL MENA 12 : Ylies Djiroun soumet Mohammad Fahmi et remporte le tournoi des poids légers",
+      excerpt: "Le 11 décembre 2026 à Al Khobar, Ylies « Broly » Djiroun soumet Mohammad Fahmi par guillotine au 2e round et décroche la ceinture des poids légers du PFL MENA 2026.",
+      category: "PFL MENA 12",
+      date: "12 Décembre 2026",
+      image: "/images/press/djirounFinalWinner.jpg"
+    },
+    {
       id: "kenza-elkihel-vice-championne-du-monde-immaf-2026",
       title: "Kenza Elkihel Vice-Championne du Monde : L'Argent Mondial à Tbilissi pour le Marseille Fight Club",
       excerpt: "À Tbilissi, Kenza Elkihel décroche la médaille d'argent aux Championnats du Monde IMMAF 2026 (-52,2 kg) au terme d'une finale d'exception contre Assita Ouattara.",

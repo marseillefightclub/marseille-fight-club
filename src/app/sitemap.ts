@@ -4,7 +4,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://marseillefightclub.com";
 
   const articleImages: Record<string, string> = {
-    "/actualite": "/images/press/kenza-elkihel-vice-championne-du-monde-immaf.jpg",
+    "/actualite": "/images/press/djirounFinalWinner.jpg",
+    "/actualite/ylies-djiroun-champion-pfl-mena-2026": "/images/press/djirounFinalWinner.jpg",
     "/actualite/kenza-elkihel-vice-championne-du-monde-immaf-2026": "/images/press/kenza-elkihel-vice-championne-du-monde-immaf.jpg",
     "/actualite/wilson-varela-victoire-marian-ziolkowski-ksw-122": "/images/press/WilsonVarela.jpeg",
     "/actualite/ylies-djiroun-victoire-assem-ghanem-pfl-mena-11": "/images/press/ylies-pfl-mena-11-winner.jpg",
@@ -21,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/coachs",
     "/tarifs",
     "/actualite",
+    "/actualite/ylies-djiroun-champion-pfl-mena-2026",
     "/actualite/kenza-elkihel-vice-championne-du-monde-immaf-2026",
     "/actualite/wilson-varela-victoire-marian-ziolkowski-ksw-122",
     "/actualite/ylies-djiroun-victoire-assem-ghanem-pfl-mena-11",
